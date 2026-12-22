@@ -50,6 +50,13 @@ section+section {margin-top:var(--gap)}
 .intro>p {margin-top:1rem}
 .skills {color:var(--muted)}
 .skills strong {color:var(--ink);margin-right:.8rem}
+.intro .skills+.skills {margin-top:.25rem}
+.skills strong {display:inline-block;min-width:5.25rem}
+table {width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.9375rem;font-variant-numeric:tabular-nums}
+caption {color:var(--muted);text-align:left;padding-bottom:.6rem}
+th,td {padding:.6rem .35rem;text-align:right;border-bottom:1px solid var(--rule)}
+th:first-child {text-align:left}
+thead {background:#f4f7fb}
 .history>div,dl {display:grid;grid-template-columns:6rem minmax(0,1fr);gap:1.25rem}
 .history>div {border-top:1px solid var(--rule);padding:1.5rem 0}
 .history>div:last-child {padding-bottom:0}
@@ -111,6 +118,9 @@ footer a {color:var(--muted)}
   .history strong,dt {font-size:.9375rem}
   article dt:not(:first-child) {margin-top:.875rem}
   .skills strong {display:block;margin-bottom:.2rem}
+  .intro .skills+.skills {margin-top:.75rem}
+  table {font-size:.875rem}
+  .tabs button {font-size:.9375rem}
   .tabs {gap:.25rem 1.125rem}
   .certificates {grid-template-columns:1fr;gap:.625rem}
   .certificates li {padding:.875rem 1rem;text-align:left}

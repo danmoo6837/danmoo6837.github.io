@@ -1,0 +1,6 @@
+# Local notes and logs
+/logs/
+*.log
+
+# Local assistant context for this workspace
+/AGENTS.md
